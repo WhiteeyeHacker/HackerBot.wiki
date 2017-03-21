@@ -6,4 +6,4 @@ You will need:
   
 How to run:  
 -Open you command promp  
-    node <file location of hackerbot.js>
+    `node <file location of hackerbot.js>`
