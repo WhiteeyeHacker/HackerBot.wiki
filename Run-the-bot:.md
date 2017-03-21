@@ -1,4 +1,4 @@
-1) Run the bot:  
+Run the bot:  
 You will need:  
 -The bot source code (hackerbot.js)  
 -[Node.js](https://nodejs.org) latest version  
