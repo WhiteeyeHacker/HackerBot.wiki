@@ -5,5 +5,6 @@ You will need:
 -Any command prompt  
   
 How to run:  
--Open you command promp  
-    `node <file location of hackerbot.js>`
+-In your command prompt  
+    `node <file location of hackerbot.js>`  
+-The bot will run as long as your command prompt is one on that command and you are connected to the internet
